@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/7f0af8a3-0365-497a-ab27-8fe7f2346d8a)
 
-**2.** Open your project settings, navigate to the **Plugins** category, and locate the **GlobalVariableSystemMini** section. Set the **Var Definition Class** to the class you created in step 1.  
+**2.** Open your project settings, navigate to the **Plugins** category, and locate the **GlobalVariableSystem** section. Set the **Var Definition Class** to the class you created in step 1.  
 
 ![image](https://github.com/user-attachments/assets/7ff7b5c7-f88c-494c-891b-cdb92e74b97f)
 
