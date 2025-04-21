@@ -8,9 +8,11 @@ class FIRSTROGUELITE_API UMyVarDefinition : public UVarDefinition
 
 public:
 
+	//Example Variable
 	UPROPERTY(EditAnywhere)
 	float Health = 0;
 
+	//Example Variable
 	UPROPERTY(BlueprintReadWrite)
 	TWeakObjectPtr<ANPCBase> LastHitNPC;
 };
