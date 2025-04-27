@@ -1,3 +1,5 @@
+# 1.1.1(20250426)
+- Fix cycle dependency restart editor node disappearance
 # 1.1.0(20250425)
 - Add support for save games.
 - Fix the crash issue caused by compiling VarDefinition.
